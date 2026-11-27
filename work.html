@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Selected Work — Md. Sameer Sakib</title>
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96x96.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -168,7 +170,7 @@
         </div>
 
         <div class="inline-flex flex-wrap gap-2">
-          <button type="button" data-work-filter="all" class="work-filter-btn chip-active px-4 py-2.5 sm:py-2 rounded-full border theme-border text-xs sm:text-sm font-medium cursor-pointer transition-all hover:border-[var(--accent)]">All (6)</button>
+          <button type="button" data-work-filter="all" class="work-filter-btn chip-active px-4 py-2.5 sm:py-2 rounded-full border theme-border text-xs sm:text-sm font-medium cursor-pointer transition-all hover:border-[var(--accent)]">All (8)</button>
           <button type="button" data-work-filter="systems" class="work-filter-btn px-4 py-2.5 sm:py-2 rounded-full border theme-border theme-surface text-xs sm:text-sm font-medium theme-text opacity-80 hover:opacity-100 cursor-pointer transition-all hover:border-[var(--accent)]">Business Systems</button>
           <button type="button" data-work-filter="products" class="work-filter-btn px-4 py-2.5 sm:py-2 rounded-full border theme-border theme-surface text-xs sm:text-sm font-medium theme-text opacity-80 hover:opacity-100 cursor-pointer transition-all hover:border-[var(--accent)]">Apps &amp; Tools</button>
         </div>
@@ -187,12 +189,14 @@
 
   <script>
     const PROJECTS = [
-      { id: 'business-crm', group: 'systems', year: '2025 — Present', title: 'Business CRM & POS System', short: 'Live retail CRM & POS running across multiple stores in Bangladesh.', stack: ['Next.js', 'Supabase', 'RBAC', 'Courier API'], url: 'https://github.com/mdsameersakib', ctaLabel: 'GitHub Profile ↗' },
-      { id: 'dental-crm', group: 'systems', year: '2026', title: 'Dental CRM Platform', short: 'Clinic platform with online booking, staff CRM, and AI patient assistant.', stack: ['Next.js', 'TypeScript', 'Supabase', 'Gemini API'], url: 'https://github.com/mdsameersakib/dental-crm', ctaLabel: 'View Repository ↗' },
-      { id: 'poralikha', group: 'systems', year: '2024 — 2025', title: 'Poralikha Education Platform', short: 'Classroom, attendance, leave approval, and calendar system for schools.', stack: ['Next.js', 'React', 'Supabase RLS', 'ShadCN UI'], url: 'https://github.com/mdsameersakib/poralikha-website', ctaLabel: 'View Repository ↗' },
-      { id: 'amartaka', group: 'products', year: '2025', title: 'AmarTaka — Finance App', short: 'Fast, offline-first personal expense tracker with multi-wallet charts.', stack: ['Next.js', 'TypeScript', 'PWA', 'Tailwind CSS'], url: 'https://github.com/mdsameersakib/AmarTaka', ctaLabel: 'View Repository ↗' },
-      { id: 'bongshobrikkho', group: 'products', year: '2023', title: 'Bongshobrikkho Family Tree', short: 'Interactive family tree builder and shared photo archive.', stack: ['React', 'React Flow', 'Zustand', 'Firestore'], url: 'https://github.com/mdsameersakib/Bongshobrikkho', ctaLabel: 'View Repository ↗' },
-      { id: 'antigravity-cli', group: 'products', year: '2026', title: 'Antigravity CLI Usage Stats', short: 'VS Code extension showing live CLI usage limits in the status bar.', stack: ['VS Code API', 'TypeScript', '35+ Installs'], url: 'https://marketplace.visualstudio.com/items?itemName=mdsameersakib.antigravitycli-usage-stats', ctaLabel: 'VS Marketplace ↗' },
+      { id: 'lensly-store', group: 'systems', year: '2025', title: 'Lensly — E-Commerce Storefront', short: 'Custom e-commerce store built for high-speed mobile shopping and checkout in Bangladesh.', stack: ['Next.js', 'TypeScript', 'E-Commerce', 'Tailwind CSS'], url: 'https://lenslybds.vercel.app/', img: './previews/lensly.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'lensly-crm', group: 'systems', year: '2025', title: 'Lensly CRM — Inventory & Orders', short: 'Internal retail CRM managing products, inventory, customer orders, and courier deliveries.', stack: ['Next.js', 'Supabase', 'Inventory', 'Order Ops'], url: 'https://lensly-crm.vercel.app/', img: './previews/lensly-crm.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'business-crm', group: 'systems', year: '2025 — Present', title: 'Business CRM & POS System', short: 'Live retail CRM, inventory, and POS platform running across multiple store locations.', stack: ['Next.js', 'Supabase', 'RBAC', 'Courier API'], url: 'https://crmus.vercel.app/', img: './previews/business-crm.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'dental-crm', group: 'systems', year: '2026', title: 'Dental CRM Platform', short: 'Multi-portal clinic platform with online booking, staff CRM, and AI patient assistant.', stack: ['Next.js', 'TypeScript', 'Supabase', 'Gemini API'], url: 'https://dentalcrmbd.vercel.app/', img: './previews/dental-crm.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'poralikha', group: 'systems', year: '2024 — 2025', title: 'Poralikha Education Platform', short: 'Classroom, attendance, leave approval, and shared calendar system for schools.', stack: ['Next.js', 'React', 'Supabase RLS', 'ShadCN UI'], url: 'https://poralikha.vercel.app/', img: './previews/poralikha.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'amartaka', group: 'products', year: '2025', title: 'AmarTaka — Finance App', short: 'Fast, offline-first personal expense tracker with multi-wallet analytics and charts.', stack: ['Next.js', 'TypeScript', 'PWA', 'Tailwind CSS'], url: 'https://amartaka.vercel.app/', img: './previews/amartaka.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'bongshobrikkho', group: 'products', year: '2023', title: 'Bongshobrikkho Family Tree', short: 'Interactive family tree builder with collaborative sharing and event tracking.', stack: ['React', 'React Flow', 'Zustand', 'Firebase'], url: 'https://bongshobrikkho.vercel.app/', img: './previews/bongshobrikkho.webp', ctaLabel: 'Live Preview ↗' },
+      { id: 'antigravity-cli', group: 'products', year: '2026', title: 'Antigravity CLI Usage Stats', short: 'VS Code extension monitoring local CLI model quotas and rate limits from the status bar.', stack: ['VS Code API', 'TypeScript', '82+ Installs'], url: 'https://marketplace.visualstudio.com/items?itemName=mdsameersakib.antigravitycli-usage-stats', img: './previews/antigravity-cli.webp', ctaLabel: 'VS Marketplace ↗' },
     ];
 
     let currentTheme = 'dark';
@@ -235,6 +239,9 @@
       grid.innerHTML = items.map(p => `
         <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="metric-item pt-5 flex flex-col justify-between group">
           <div>
+            <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border theme-border theme-surface mb-4">
+              <img src="${p.img}" alt="${p.title} preview" width="720" height="450" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300" />
+            </div>
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-xs uppercase tracking-widest theme-text opacity-65">${p.year}</span>
               <span class="font-mono text-xs font-medium theme-accent-text group-hover:translate-x-0.5 transition-transform">${p.ctaLabel}</span>
